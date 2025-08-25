@@ -1,0 +1,22 @@
+Copyright (c) 2025 Abhay Singh. All rights reserved.
+
+This project and all associated files (the "Software") are the intellectual
+property of Abhay Singh.
+
+Permission is hereby granted to Sopra Steria (the "Organization") to review,
+evaluate, and use this project solely for the purposes of internship evaluation
+and academic/organizational assessment.
+
+Restrictions:
+- The Software may not be copied, modified, distributed, or used for
+  commercial purposes without prior written permission from the Author.
+- Unauthorized use, reproduction, or distribution of this Software is strictly
+  prohibited.
+
+Disclaimer:
+The Software is provided "as is", without warranty of any kind, express or
+implied. The Author shall not be liable for any damages or claims arising from
+the use of this Software.
+
+Author: Abhay Singh  
+Year: 2025
